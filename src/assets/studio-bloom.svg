@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="900" viewBox="0 0 720 900">
+<rect width="720" height="900" fill="#f6f5ef"/><rect x="42" y="42" width="636" height="816" rx="24" fill="#fff" stroke="#d9dfd8" stroke-width="3"/>
+<rect x="42" y="42" width="636" height="18" rx="9" fill="#a16c53"/>
+<text x="88" y="142" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#a16c53" letter-spacing="5">CAREER OPPORTUNITY</text>
+<text x="88" y="258" font-family="Arial,sans-serif" font-size="58" font-weight="700" fill="#1f302b">STUDIO BLOOM</text>
+<text x="88" y="338" font-family="Arial,sans-serif" font-size="33" font-weight="600" fill="#40534c">Marketing Intern</text>
+<rect x="88" y="408" width="544" height="2" fill="#d9dfd8"/>
+<text x="88" y="480" font-family="Arial,sans-serif" font-size="24" fill="#52625c">INTERNSHIP PROGRAM</text>
+<text x="88" y="545" font-family="Arial,sans-serif" font-size="21" fill="#52625c">Learn, contribute, and grow with us.</text>
+<rect x="88" y="632" width="544" height="106" rx="14" fill="#a16c53"/>
+<text x="122" y="677" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#fff">APPLICATION DEADLINE</text>
+<text x="122" y="715" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#fff">Not specified</text>
+<text x="88" y="800" font-family="Arial,sans-serif" font-size="16" fill="#84918b">FICTIONAL SAMPLE · FOR DEMONSTRATION ONLY</text>
+</svg>
